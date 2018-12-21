@@ -14,6 +14,16 @@ ssh-keygen -R 192.168.3.10
 
 
 
+TCPIP
+    https://www.prometec.net/tcpip/
+Mascaras
+    https://fireosoft.com.co/blogs/para-que-sirve-la-mascara-de-red/
+static IP configuration and access ssh
+    https://www.raspberrypi.org/documentation/remote-access/ssh/unix.md
+    https://www.prometec.net/raspberry-pi-ip-estatica/
+GUI remote access with VNC
+    https://www.prometec.net/rpi-acceso-remoto-grafico/
+
 VNC
     https://www.prometec.net/rpi-acceso-remoto-grafico/
 https://www.raspberrypi.org/documentation/remote-access/vnc/
