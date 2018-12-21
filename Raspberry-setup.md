@@ -36,3 +36,8 @@ Password: raspberry
 To change password, use “sudo passwd” command.
 
 If raspbian freezes, disconnect usbs and HDMi can help. Disconnect supply could corrupt system files. Use ctrl+alt+f1 to switch to kernel, and use sudo reboot. To return to GUI, use ctrl+alt+f7
+
+
+
+
+[Read only!](https://learn.adafruit.com/read-only-raspberry-pi/overview)
