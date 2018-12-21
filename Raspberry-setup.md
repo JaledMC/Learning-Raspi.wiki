@@ -41,3 +41,11 @@ If raspbian freezes, disconnect usbs and HDMi can help. Disconnect supply could 
 
 
 [Read only!](https://learn.adafruit.com/read-only-raspberry-pi/overview)
+
+
+
+https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
+install i2c tools to know the devices address
+sudo apt-get install i2c-tools
+        Install smbus to use i2c pins and reboot
+apt-get install python-smbus
