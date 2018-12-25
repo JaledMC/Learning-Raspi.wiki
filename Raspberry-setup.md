@@ -49,3 +49,5 @@ install i2c tools to know the devices address
 sudo apt-get install i2c-tools
         Install smbus to use i2c pins and reboot
 apt-get install python-smbus
+
+[raspberry fan gpios initialization](https://hackernoon.com/how-to-control-a-fan-to-cool-the-cpu-of-your-raspberrypi-3313b6e7f92c)
