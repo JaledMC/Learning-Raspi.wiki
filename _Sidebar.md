@@ -1,6 +1,0 @@
-[Raspberry setup](https://github.com/JaledMC/Learning-Raspi/wiki/Raspberry-setup)  
-[GPIO control](https://github.com/JaledMC/Learning-Raspi/wiki/GPIO-control)  
-[Run programs at startup](https://github.com/JaledMC/Learning-Raspi/wiki/Run-programs-at-startup)  
-[Remote access](https://github.com/JaledMC/Learning-Raspi/wiki/Remote-access)  
-[3G Dongle](https://github.com/JaledMC/Learning-Raspi/wiki/3G-Dongle)  
-[Watchdog configuration](https://github.com/JaledMC/Learning-Raspi/wiki/Watchdog-configuration)  
